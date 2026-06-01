@@ -9,7 +9,7 @@ pygame.init()
 WIDTH, HEIGHT = 600, 400
 BLOCK_SIZE = 20
 SPEED = 10
-
+                                                                                                                                                                                        
 BACKGROUND_COLOR = (20, 20, 20)
 SNAKE_COLOR = (255, 0, 0)
 FOOD_COLOR = (0, 0, 255)
@@ -26,7 +26,7 @@ def show_score(score):
     screen.blit(score_surface, (10, 10))
 
 def generate_food(snake_body):
-    "
+    
     while True:
         x = random.randint(0, (WIDTH - BLOCK_SIZE) // BLOCK_SIZE) * BLOCK_SIZE
         y = random.randint(0, (HEIGHT - BLOCK_SIZE) // BLOCK_SIZE) * BLOCK_SIZE
